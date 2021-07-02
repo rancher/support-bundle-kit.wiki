@@ -34,5 +34,7 @@
 
 # References
 Longhorn support bundle: https://github.com/longhorn/longhorn-manager/blob/27c93ca97bf6966c7a946ef223366f3ac6e70d62/manager/misc.go#L112
+
 Harvester support bundle: this repo
+
 KCP: https://github.com/kcp-dev/kcp
